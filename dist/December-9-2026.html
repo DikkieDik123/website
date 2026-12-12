@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="How I solved the Bellingcat December 9, 2026 challenge using clues in a London street scene." />
+        <meta name="author" content="Dick Stuut" />
+        <title>Bellingcat December 9 - December 2026</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-light" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="Index.html">Home</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="Index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="about.html">About me</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <header class="masthead" style="background-image: url('assets/img/December-9-bg.jpg')">
+            <div class="container position-relative px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <div class="site-heading">
+                            <h1>Bellingcat December 9</h1>
+                            <span class="subheading">December 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <article class="mb-4">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <p>Time for another December daily. Most of them are very easy. Reverse image search, open Google Earth, copy coordinates and Bob’s your uncle. The challenge on December 9 was trickier – thus more fun, so here’s how I solved it.</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Challenge%20image.png" alt="The December 9 Bellingcat challenge showing a London street, a mini roundabout and entrance signs" class="img-fluid" />
+                            <figcaption class="figure-caption">The December 9 challenge image. Puzzle by Faaiz Kaleem.</figcaption>
+                        </figure>
+                        <p>From the first glance of the image, I know the photographer was in the UK. I can see this in the cars, the road markings and the houses. Reverse-image searching this picture did not give any useful results, except confirming that it is in fact in the UK.</p>
+                        <p>Let’s look at the details. The red car on the left. Even though the compression messes with the letters, the beginning of the numberplate is clear: LS17. From the challenge on December 4, I learned that UK numberplates are based on location, at least the first part. After a quick Google, I learn that LS is registered in Northwest-London, and 17 means that the car is from 2017. The image is thus relatively recent. Also, the house that is for sale is sold by a real estate company called Pedder, and they only do business in London. In the distance a mini roundabout is visible. We know that it is a proper 4-way roundabout, and that the road where the photographer stands on has no road markings.</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Number%20Plate.png" alt="Close-up of the red car's UK number plate, with the LS17 prefix visible" class="img-fluid" />
+                            <figcaption class="figure-caption">The red car’s number plate starts with LS17.</figcaption>
+                        </figure>
+                        <p>Combining all of this information, I fired up the Bellingcat OSM tool (<a href="https://osm-search.bellingcat.com/">osm-search.bellingcat.com</a>) and searched for all mini roundabouts in Northwest London. Turns out, there were many. I went through a bunch of them, but none of them fit the criteria of the 4-way crossing or matched the road markings.</p>
+                        <p>I needed to think different. For me, this means going back to the picture and looking for different clues. On the right we can see a brick wall and Entrance 1 and Entrance 2. Judging by the pedestrians walking towards these, I thought it might be a public transport station. However, it’s not part of the official tube, as the signs differ. So, I did some research in the other forms of public transport it might be. However, trains stations that use the “entrance 1” and “entrance 2” format have very different design of the font, colors, and are quite rare. The tram has different logos too, as well as bus stations.</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Right%20side%20of%20the%20image.png" alt="Close-up of the brick wall, Entrance 1 and Entrance 2 signs, and two metal rings" class="img-fluid" />
+                            <figcaption class="figure-caption">The entrances and the unusual rings on the brick wall.</figcaption>
+                        </figure>
+                        <p>Then, admittedly using AI, I formulated what other public buildings might use these signs. Hospitals, Schools and Stadiums can all use these signs. It clearly doesn’t look like a hospital, so we are left with schools and stadiums. When I went to ask what the round things on the wall were (marked with green in the figure above), the AI suggested it might be rings for binbags, or rings that serve to anchor things like barriers.</p>
+                        <p>Still, that’s not really enough information to find the location. In hindsight, even knowing where the location is, I would not find it using the Bellingcat OSM tool. So, it’s good that I, again, shifted focus.</p>
+                        <p>The horizon can tell a lot about location. Now, at first, I thought the background was not giving many clues. But let’s try anyway. Most noticeable are a brown building, a red-white flat and two tall towers in the distance. The two towers seem to have something attached to them, but it’s hard to tell what because of the JPEG compression.</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/horizon.png" alt="Zoomed-in view of the distant brown building, red-and-white building and towers" class="img-fluid" />
+                            <figcaption class="figure-caption">The distant skyline, including two towers and a red-and-white building.</figcaption>
+                        </figure>
+                        <p>I fired up Wikipedia and found a list of power stations in London. However, after clicking and reviewing every entry (this only took a few minutes), I concluded that none of the entries match the towers in the picture. So, I asked AI the following question – or a very similar one, because I deleted the chat history already – “What could these two towers be? They are in or around London, are very tall and seem to have things attached to the top”. It suggested that it could be the IKEA towers in Croydon. Searching for “Ikea Croydon towers” in Google images and scrolling down, it led to a result where the tower is visible, but also the red-white flat. Bingo!</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Youtube%20result%20ikea%20towers.png" alt="Google Images results for IKEA Croydon towers, with the matching tower and red-and-white building marked" class="img-fluid" />
+                            <figcaption class="figure-caption">The search result that connected the towers and red-and-white building.</figcaption>
+                        </figure>
+                        <p>Next, I fired up Google Earth and found the location of the towers. I also found the flat. From there, it’s a straight line up a hill to our target; a hill or a school on a road that features a mini roundabout.</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Line%20on%20google%20earth.png" alt="Google Earth view tracing a line from the towers and red-and-white building to the target area" class="img-fluid" />
+                            <figcaption class="figure-caption">The line of sight from the skyline to the target area.</figcaption>
+                        </figure>
+                        <p>There is, in fact, a stadium. Let’s use Street View to verify it’s the right location.</p>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Stadium.png" alt="The stadium near the target street" class="img-fluid" />
+                            <figcaption class="figure-caption">The stadium that helped identify the location.</figcaption>
+                        </figure>
+                        <figure class="figure">
+                            <img src="assets/img/December%20Daily%209%20december/Streetview%20location.png" alt="Street View of the matching street, entrances and brick wall" class="img-fluid" />
+                            <figcaption class="figure-caption">Street View confirms the matching street scene.</figcaption>
+                        </figure>
+                        <p>It’s a definitive match! The signs of Entrance 1 and Entrance 2 are matching, as well as the brick wall, the red-white building on the horizon, the lines on the road, etcetera. Now, copying the coordinates and selecting the right square on the Bellingcat website, we finished the challenge!</p>
+                    </div>
+                </div>
+            </div>
+        </article>
+        <footer class="border-top">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-md-10 col-lg-8 col-xl-7">
+                        <ul class="list-inline text-center">
+                            <li class="list-inline-item">
+                                <a href="https://www.linkedin.com/in/dstuut">
+                                    <span class="fa-stack fa-lg">
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <i class="fab fa-linkedin-in fa-stack-1x fa-inverse"></i>
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="mailto:ds2110full@gmail.com">
+                                    <span class="fa-stack fa-lg">
+                                        <i class="fas fa-circle fa-stack-2x"></i>
+                                        <i class="fas fa-envelope fa-stack-1x fa-inverse"></i>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="small text-center text-muted fst-italic">Copyright &copy; Dick Stuut <script>document.write(new Date().getFullYear())</script></div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
